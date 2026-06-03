@@ -1,0 +1,8 @@
+{
+  "name": "EthioCV",
+  "description": "Professional CV and cover letter generator tailored for Ethiopian job seekers applying for domestic roles in Ethiopia or relocating to the GCC region, featuring AI enhancements, multilingual chat assistance, and localized exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://dubaicv-vfnf.vercel.app/sitemap.xml
